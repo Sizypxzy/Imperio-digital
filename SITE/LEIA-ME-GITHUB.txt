@@ -1,0 +1,23 @@
+IMPÉRIO DIGITAL IA - SITE FINAL CORRIGIDO
+
+Arquivos:
+- index.html
+- parte1.html
+- parte2.html
+- parte3.html
+- LEIA-ME-GITHUB.txt
+
+Correções feitas:
+1. As imagens agora estão embutidas no próprio index.html, então não dependem de pasta assets.
+2. O texto do canto superior direito foi removido.
+3. O texto inicial foi redesenhado com fonte, cor e hierarquia mais premium.
+4. As imagens foram convertidas para WebP leve antes de serem embutidas.
+
+Tamanho aproximado das imagens otimizadas:
+- mockup principal: 52.4 KB
+- painel interativo: 50.3 KB
+- transformação digital: 73.0 KB
+
+Como usar no GitHub:
+Envie os arquivos soltos na raiz do repositório.
+O GitHub Pages abrirá automaticamente o index.html.
